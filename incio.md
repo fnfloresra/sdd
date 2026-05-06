@@ -1,0 +1,4 @@
+## Como cargar los datasets al sistema
+
+Inicialmente se cargan 5 datasets en formato CSV, estos contienen series de tiempo multivariable con 14 datos de parametros de calidad de agua y metales con una periodicidad semanal por alrededor de 10 anios de duracion.
+Se debera hacer un pre check de los datos de cada CSV files para determinar si : 1) hay fechas faltantes? tomar en cuenta que los CSV files son MTS con periodos semanales, si hay alguna fecha faltante ya que las fechas son consecutivas, hay que detectarlo y si hay algun dato faltanta tamnbien. Ante estas dos situaciones, el sistema deja de prooceasr cualquier ingreso de datos, se aborta. 
